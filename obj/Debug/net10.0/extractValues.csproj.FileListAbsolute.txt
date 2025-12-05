@@ -1,0 +1,14 @@
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\extractValues.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\extractValues.AssemblyInfoInputs.cache
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\extractValues.AssemblyInfo.cs
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\extractValues.csproj.CoreCompileInputs.cache
+C:\Users\RickyMandich\PROJECT\extractValues\bin\Debug\net10.0\extractValues.exe
+C:\Users\RickyMandich\PROJECT\extractValues\bin\Debug\net10.0\extractValues.deps.json
+C:\Users\RickyMandich\PROJECT\extractValues\bin\Debug\net10.0\extractValues.runtimeconfig.json
+C:\Users\RickyMandich\PROJECT\extractValues\bin\Debug\net10.0\extractValues.dll
+C:\Users\RickyMandich\PROJECT\extractValues\bin\Debug\net10.0\extractValues.pdb
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\extractValues.dll
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\refint\extractValues.dll
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\extractValues.pdb
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\extractValues.genruntimeconfig.cache
+C:\Users\RickyMandich\PROJECT\extractValues\obj\Debug\net10.0\ref\extractValues.dll
